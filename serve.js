@@ -38,5 +38,5 @@ http.createServer((req, res) => {
     res.end(data);
   });
 }).listen(PORT, () => {
-  console.log(`Constelar preview running at http://localhost:${PORT}`);
+  console.log(`Estelar preview running at http://localhost:${PORT}`);
 });
