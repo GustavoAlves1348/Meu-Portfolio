@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Constelar — Estúdio de Web Design</title>
+<meta name="description" content="Constelar é um estúdio de web design. Eu crio sites institucionais, portfólios, sistemas web avançados e aplicativos Android publicados na Play Store.">
+<link rel="icon" type="image/png" href="assets/mark-source.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<canvas id="constellation"></canvas>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap">
+    <a href="#top" class="brand">
+      <img src="assets/mark-source.png" alt="Marca Constelar">
+      <span class="brand-word">CONSTELAR</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#servicos">Serviços</a>
+      <a href="#portfolio">Portfólio</a>
+      <a href="#processo">Como funciona</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="btn btn-primary desktop-only" href="https://wa.me/5511972409613?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Constelar%20e%20quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener">
+        Falar no WhatsApp
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <img class="hero-mark" src="assets/mark-source.png" alt="">
+      <h1>Sites e sistemas que <em>conectam</em> ideia e resultado.</h1>
+      <p class="hero-sub">Eu crio sites e portfólios bonitos, sistemas web mais avançados e aplicativos Android publicados na Play Store. Do primeiro rascunho até o ar.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="#portfolio">Ver o que eu faço</a>
+        <a class="btn btn-ghost" href="https://wa.me/5511972409613?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Constelar%20e%20quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener">Falar no WhatsApp</a>
+      </div>
+    </div>
+    <div class="hero-scroll"><span>Role</span><span class="line"></span></div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section class="services" id="servicos">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow"><svg class="eyebrow-dot" viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true"><circle cx="4" cy="19" r="1.7"/><circle cx="13" cy="6" r="1.7"/><circle cx="21" cy="13" r="1.7"/><path d="M4 19 13 6 21 13" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>Serviços</span>
+        <h2>Três formas de construir a sua presença.</h2>
+        <p>Todo projeto começa do mesmo jeito: entender o que você precisa. Daí ele pode ir por três caminhos.</p>
+      </div>
+
+      <div class="service-grid reveal">
+        <div class="service-card">
+          <span class="service-index">01</span>
+          <h3>Sites e portfólios</h3>
+          <p>Um site rápido, bonito e fácil de atualizar. Ideal pra quem quer mostrar o próprio trabalho, ganhar confiança e ser fácil de encontrar.</p>
+          <div class="service-tags">
+            <span>Site institucional</span>
+            <span>Portfólio pessoal</span>
+            <span>Landing page</span>
+            <span>Design responsivo</span>
+          </div>
+        </div>
+        <div class="service-card">
+          <span class="service-index">02</span>
+          <h3>Sistemas web avançados</h3>
+          <p>Quando o site precisa fazer mais: login de usuário, painel de admin e banco de dados.</p>
+          <div class="service-tags">
+            <span>Painel de admin</span>
+            <span>Login de usuário</span>
+            <span>Banco de dados</span>
+          </div>
+        </div>
+        <div class="service-card">
+          <span class="service-index">03</span>
+          <h3>Aplicativos Android</h3>
+          <p>Desenvolvo aplicativo Android do zero e publico na Play Store, testado em aparelho real antes de chegar no seu cliente.</p>
+          <div class="service-tags">
+            <span>App Android</span>
+            <span>Publicação na Play Store</span>
+            <span>Testes em aparelho real</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section class="portfolio" id="portfolio">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow"><svg class="eyebrow-dot" viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true"><circle cx="4" cy="19" r="1.7"/><circle cx="13" cy="6" r="1.7"/><circle cx="21" cy="13" r="1.7"/><path d="M4 19 13 6 21 13" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>Portfólio</span>
+        <h2>Tipos de projeto que eu construo.</h2>
+        <p>Estes cartões mostram exemplos do tipo de trabalho que eu faço — o seu projeto real entra aqui assim que sair do forno.</p>
+      </div>
+
+      <div class="project-grid reveal reveal-stagger">
+        <!-- Card 1 -->
+        <article class="project-card">
+          <div class="project-visual">
+            <span class="tag">Portfólio pessoal</span>
+            <svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice">
+              <rect width="400" height="250" fill="#2b2a2f"/>
+              <g stroke="rgba(253,252,251,0.55)" stroke-width="1.2" fill="none">
+                <circle cx="120" cy="90" r="34"/>
+                <line x1="170" y1="72" x2="300" y2="72"/>
+                <line x1="170" y1="96" x2="270" y2="96"/>
+                <line x1="60" y1="160" x2="340" y2="160"/>
+                <line x1="60" y1="184" x2="250" y2="184"/>
+                <line x1="60" y1="208" x2="290" y2="208"/>
+              </g>
+              <g fill="rgba(253,252,251,0.9)">
+                <circle cx="120" cy="90" r="3"/>
+              </g>
+            </svg>
+          </div>
+          <div class="project-body">
+            <h3>Portfólio pessoal</h3>
+            <p>Vitrine elegante pra profissional liberal ou criativo mostrar trabalho e atrair cliente novo.</p>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="project-card">
+          <div class="project-visual">
+            <span class="tag">Catálogo + admin</span>
+            <svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice">
+              <rect width="400" height="250" fill="#2b2a2f"/>
+              <g stroke="rgba(253,252,251,0.5)" stroke-width="1.2" fill="none">
+                <rect x="30" y="40" width="100" height="70" rx="2"/>
+                <rect x="150" y="40" width="100" height="70" rx="2"/>
+                <rect x="270" y="40" width="100" height="70" rx="2"/>
+                <rect x="30" y="130" width="100" height="70" rx="2"/>
+                <rect x="150" y="130" width="100" height="70" rx="2"/>
+              </g>
+              <g fill="rgba(253,252,251,0.85)">
+                <circle cx="300" cy="150" r="26"/>
+              </g>
+              <g stroke="#2b2a2f" stroke-width="1.4">
+                <path d="M289 150 l8 8 l16 -18" fill="none"/>
+              </g>
+            </svg>
+          </div>
+          <div class="project-body">
+            <h3>Catálogo com painel de admin</h3>
+            <p>Loja, imobiliária ou catálogo de produto — com uma área pra você adicionar item sem mexer em código.</p>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="project-card">
+          <div class="project-visual">
+            <span class="tag">App Android</span>
+            <svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice">
+              <rect width="400" height="250" fill="#2b2a2f"/>
+              <g stroke="rgba(253,252,251,0.55)" stroke-width="1.2" fill="none">
+                <rect x="155" y="28" width="90" height="194" rx="14"/>
+                <line x1="175" y1="55" x2="225" y2="55"/>
+                <line x1="175" y1="75" x2="225" y2="75"/>
+                <line x1="175" y1="95" x2="208" y2="95"/>
+              </g>
+              <g fill="rgba(253,252,251,0.9)">
+                <circle cx="200" cy="188" r="15"/>
+              </g>
+              <g fill="#2b2a2f">
+                <path d="M195 181 l0 14 l12 -7 z"/>
+              </g>
+            </svg>
+          </div>
+          <div class="project-body">
+            <h3>Aplicativo Android</h3>
+            <p>Do primeiro protótipo até publicado na Play Store, testado em aparelho de verdade antes de chegar no seu cliente.</p>
+          </div>
+        </article>
+      </div>
+      <p class="project-note">Tem um projeto parecido com algum desses? Me chama e a gente conversa sobre o seu caso.</p>
+    </div>
+  </section>
+
+  <!-- PROCESSO -->
+  <section class="process" id="processo">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow"><svg class="eyebrow-dot" viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true"><circle cx="4" cy="19" r="1.7"/><circle cx="13" cy="6" r="1.7"/><circle cx="21" cy="13" r="1.7"/><path d="M4 19 13 6 21 13" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>Como funciona</span>
+        <h2>Do primeiro papo até o site no ar.</h2>
+      </div>
+
+      <div class="process-track reveal reveal-stagger">
+        <div class="process-step">
+          <div class="process-node">01</div>
+          <h3>Conversa</h3>
+          <p>A gente conversa sobre o que você precisa, pra quem é o site e o que ele tem que fazer.</p>
+        </div>
+        <div class="process-step">
+          <div class="process-node">02</div>
+          <h3>Protótipo</h3>
+          <p>Eu mostro como o site vai ficar antes de programar tudo, pra ajustar o que for preciso.</p>
+        </div>
+        <div class="process-step">
+          <div class="process-node">03</div>
+          <h3>Desenvolvimento</h3>
+          <p>Eu construo o site ou sistema de verdade, com o cuidado nos detalhes que aparece no resultado final.</p>
+        </div>
+        <div class="process-step">
+          <div class="process-node">04</div>
+          <h3>Entrega e suporte</h3>
+          <p>Coloco no ar e continuo por perto pra ajudar com ajuste, dúvida ou próxima etapa.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="contact" id="contato">
+    <div class="wrap">
+      <span class="eyebrow reveal"><svg class="eyebrow-dot" viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true"><circle cx="4" cy="19" r="1.7"/><circle cx="13" cy="6" r="1.7"/><circle cx="21" cy="13" r="1.7"/><path d="M4 19 13 6 21 13" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>Contato</span>
+      <h2 class="reveal">Vamos conversar sobre o seu projeto?</h2>
+      <p class="lede reveal">Me chama no WhatsApp e conta o que você precisa. É rápido e sem compromisso.</p>
+      <div class="contact-actions reveal">
+        <a class="btn btn-primary" href="https://wa.me/5511972409613?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Constelar%20e%20quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener">Falar no WhatsApp</a>
+      </div>
+      <p class="contact-detail reveal">WhatsApp (11) 97240-9613</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-brand">
+      <img src="assets/mark-source.png" alt="Marca Constelar">
+      <span>CONSTELAR</span>
+    </div>
+    <div class="footer-links">
+      <a href="#servicos">Serviços</a>
+      <a href="#portfolio">Portfólio</a>
+      <a href="https://wa.me/5511972409613" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+    <div class="footer-meta">&copy; 2026 Constelar. Todos os direitos reservados.</div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5511972409613?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Constelar%20e%20quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32" fill="currentColor"><path d="M16.001 3C9.383 3 4 8.383 4 15.001c0 2.386.7 4.607 1.902 6.472L4 29l7.73-1.868A11.94 11.94 0 0 0 16.001 27C22.619 27 28 21.617 28 15.001 28 8.383 22.619 3 16.001 3zm0 21.7a9.66 9.66 0 0 1-4.933-1.352l-.353-.21-4.59 1.109 1.132-4.472-.23-.366A9.665 9.665 0 0 1 6.3 15c0-5.352 4.35-9.7 9.701-9.7 5.352 0 9.7 4.348 9.7 9.7 0 5.352-4.348 9.7-9.7 9.7zm5.318-7.264c-.29-.146-1.719-.848-1.985-.945-.266-.097-.46-.146-.653.146-.194.291-.75.945-.92 1.14-.17.194-.34.218-.63.073-.29-.146-1.225-.451-2.334-1.44-.863-.77-1.446-1.72-1.615-2.011-.17-.29-.018-.448.128-.593.131-.13.29-.34.436-.51.145-.17.194-.29.29-.485.097-.194.049-.364-.024-.51-.073-.146-.653-1.574-.895-2.155-.236-.567-.475-.49-.653-.5-.169-.008-.363-.01-.557-.01-.194 0-.51.073-.777.364-.267.291-1.018.995-1.018 2.425 0 1.43 1.042 2.812 1.187 3.006.145.194 2.052 3.133 4.972 4.393.694.3 1.235.479 1.657.613.696.221 1.33.19 1.83.115.558-.083 1.719-.702 1.961-1.38.242-.678.242-1.259.17-1.38-.073-.122-.266-.194-.556-.34z"/></svg>
+</a>
+
+<script src="js/main.js"></script>
+</body>
+</html>
